@@ -1,1 +1,1 @@
-# [点击進入慧真网](https://cutt.ly/dyTO0Dv)
+# [点击進入滙真网](https://cutt.ly/dyTO0Dv)

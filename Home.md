@@ -1,3 +1,6 @@
-### [● 点击此处進入滙真网](https://is.gd/1o3ZD2)
 
-### [● 点击此处進入滙真网](https://cutt.ly/ByI9usE)
+***
+### [● 滙真网入口1](https://is.gd/1o3ZD2)
+
+### [● 滙真网入口2](https://cutt.ly/ByI9usE)
+
